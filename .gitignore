@@ -1,0 +1,5 @@
+# Puzzle inputs stay private: Advent of Code asks people not to share them
+inputs/
+*.input.txt
+node_modules/
+.env

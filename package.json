@@ -1,0 +1,10 @@
+{
+  "name": "advent-of-code-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "node scripts/new-day.mjs",
+    "day": "node scripts/run.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
